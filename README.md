@@ -1,4 +1,4 @@
-# 🟢 DES 20260430 PRG-301 jueves
+# 🟢 DES 20260506 PRG-301 jueves
 
 ## DES01: Validar edad
 Crea un programa que solicite una edad y valide que sea mayor que 0. El programa debe pedir la edad de la persona.
